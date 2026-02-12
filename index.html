@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <section>
+    <h1>Answer the questions</h1>
+
+    <div class="question">
+      2 + 2 = <input id="q1" type="text">
+      <button onclick="checkAnswer('q1', 4)">Check answer</button>
+    </div>
+
+    <div class="question">
+      7 - 3 = <input id="q2" type="text">
+      <button onclick="checkAnswer('q2', 4)">Check answer</button>
+    </div>
+
+    <div class="question">
+      7 + 3 = <input id="q3" type="text">
+      <button onclick="checkAnswer('q3', 10)">Check answer</button>
+    </div>
+
+    <div class="question">
+      10 - 9 = <input id="q4" type="text">
+      <button onclick="checkAnswer('q4', 1)">Check answer</button>
+    </div>
+  </section>
+</body>
+</html>
